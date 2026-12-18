@@ -11,7 +11,7 @@ I build AI agent systems end to end: models, tools, memory, orchestration, inter
 | Project | What I’m building | Links |
 | --- | --- | --- |
 | **NanoCrew** | A self-hosted crew of AI agents with Docker sandboxes, memory, schedules, handoffs, and human approvals. | [GitHub](https://github.com/shivasaini04/nanocrew) · [Quickstart](https://github.com/shivasaini04/nanocrew#quickstart-docker) |
-| **Memeostan** | A virtual nation with citizenship, governance, courts, and an AI civil service. | [GitHub](https://github.com/shivasaini04/memeostan-open) · [Live](https://memeostan.xyz) |
+| **Memeostan** | A tiny online country with one silly law a day. Obey it or rebel; the funniest rebel becomes the next ruler. | [GitHub](https://github.com/shivasaini04/memeostan-open) · [Live](https://memeostan.xyz) |
 | **Sindara Studio** | Code-drawn video starters, shared timelines, procedural audio, and an agent-guided production toolkit. The studio also makes stories, explainers, brand concepts, and animated series. | [GitHub](https://github.com/shivasaini04/sindara-open) · [Studio](https://sindara.axoncrew.com) |
 | **Memeostan Voice** | An experimental Exotel voice-agent starter for Hindi and Hinglish, with a browser demo and operator dashboard. | [GitHub](https://github.com/shivasaini04/memeostan-voice) · [App](https://voice.memeostan.xyz) |
 
